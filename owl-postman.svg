@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#fdf8ee" />
+  <circle cx="97" cy="730" r="31" fill="#5d4a2b" opacity="0.034" />
+<circle cx="703" cy="316" r="18" fill="#5d4a2b" opacity="0.043" />
+<circle cx="129" cy="85" r="39" fill="#5d4a2b" opacity="0.055" />
+<circle cx="747" cy="313" r="31" fill="#5d4a2b" opacity="0.042" />
+<circle cx="725" cy="209" r="45" fill="#5d4a2b" opacity="0.035" />
+<circle cx="400" cy="507" r="15" fill="#5d4a2b" opacity="0.041" />
+<circle cx="800" cy="470" r="13" fill="#5d4a2b" opacity="0.029" />
+<circle cx="289" cy="399" r="37" fill="#5d4a2b" opacity="0.020" />
+<circle cx="282" cy="170" r="14" fill="#5d4a2b" opacity="0.079" />
+<circle cx="13" cy="508" r="20" fill="#5d4a2b" opacity="0.039" />
+<circle cx="494" cy="316" r="41" fill="#5d4a2b" opacity="0.049" />
+<circle cx="452" cy="362" r="19" fill="#5d4a2b" opacity="0.049" />
+<circle cx="787" cy="648" r="34" fill="#5d4a2b" opacity="0.039" />
+<circle cx="724" cy="558" r="11" fill="#5d4a2b" opacity="0.033" />
+<circle cx="220" cy="718" r="41" fill="#5d4a2b" opacity="0.049" />
+<circle cx="189" cy="59" r="12" fill="#5d4a2b" opacity="0.067" />
+<circle cx="299" cy="214" r="13" fill="#5d4a2b" opacity="0.039" />
+<circle cx="716" cy="747" r="40" fill="#5d4a2b" opacity="0.046" />
+<circle cx="752" cy="137" r="26" fill="#5d4a2b" opacity="0.023" />
+<circle cx="380" cy="24" r="32" fill="#5d4a2b" opacity="0.055" />
+<circle cx="370" cy="28" r="23" fill="#5d4a2b" opacity="0.073" />
+<circle cx="228" cy="263" r="13" fill="#5d4a2b" opacity="0.043" />
+  <rect x="24" y="24" width="752" height="752" fill="none" stroke="#ffd166" stroke-width="8" rx="26" opacity="0.65" />
+  <ellipse cx="159" cy="545" rx="215" ry="164" fill="#f7b32b" opacity="0.31" transform="rotate(314 159 545)" />
+<ellipse cx="673" cy="348" rx="116" ry="163" fill="#ff9f1c" opacity="0.30" transform="rotate(73 673 348)" />
+<ellipse cx="262" cy="315" rx="173" ry="107" fill="#ffd166" opacity="0.30" transform="rotate(349 262 315)" />
+<ellipse cx="584" cy="120" rx="234" ry="169" fill="#ef476f" opacity="0.22" transform="rotate(356 584 120)" />
+<ellipse cx="118" cy="398" rx="150" ry="53" fill="#ff6f61" opacity="0.26" transform="rotate(40 118 398)" />
+  <path d="M 196 771 Q 762 192 452 103" stroke="#ff9f1c" stroke-width="4.58" stroke-linecap="round" fill="none" opacity="0.48" />
+<path d="M 601 219 Q 370 738 209 86" stroke="#ff9f1c" stroke-width="4.06" stroke-linecap="round" fill="none" opacity="0.72" />
+<path d="M 488 634 Q 461 263 375 349" stroke="#ffd166" stroke-width="1.89" stroke-linecap="round" fill="none" opacity="0.76" />
+<path d="M 436 390 Q 191 31 342 752" stroke="#06d6a0" stroke-width="1.82" stroke-linecap="round" fill="none" opacity="0.79" />
+<path d="M 565 263 Q 676 57 235 257" stroke="#f7b32b" stroke-width="2.42" stroke-linecap="round" fill="none" opacity="0.70" />
+<path d="M 607 332 Q 669 143 796 663" stroke="#0d7fd3" stroke-width="4.13" stroke-linecap="round" fill="none" opacity="0.51" />
+<path d="M 513 123 Q 725 490 575 71" stroke="#8b5cf6" stroke-width="2.21" stroke-linecap="round" fill="none" opacity="0.77" />
+<path d="M 376 150 Q 61 48 154 570" stroke="#ff6f61" stroke-width="3.32" stroke-linecap="round" fill="none" opacity="0.53" />
+<path d="M 38 251 Q 606 37 766 524" stroke="#06d6a0" stroke-width="4.53" stroke-linecap="round" fill="none" opacity="0.78" />
+<path d="M 37 126 Q 225 254 757 357" stroke="#ffd166" stroke-width="2.09" stroke-linecap="round" fill="none" opacity="0.45" />
+<path d="M 757 640 Q 15 753 552 145" stroke="#f7b32b" stroke-width="1.23" stroke-linecap="round" fill="none" opacity="0.82" />
+<path d="M 318 575 Q 94 721 287 99" stroke="#f7b32b" stroke-width="4.50" stroke-linecap="round" fill="none" opacity="0.85" />
+  <circle cx="628" cy="133" r="6.30" fill="#8b5cf6" opacity="0.7" />
+<circle cx="29" cy="231" r="7.49" fill="#06d6a0" opacity="0.7" />
+<circle cx="662" cy="282" r="2.83" fill="#ef476f" opacity="0.7" />
+<circle cx="660" cy="570" r="7.70" fill="#ff9f1c" opacity="0.7" />
+<circle cx="360" cy="629" r="4.20" fill="#06d6a0" opacity="0.7" />
+<circle cx="671" cy="222" r="2.52" fill="#3caea3" opacity="0.7" />
+<circle cx="171" cy="190" r="3.12" fill="#ffd166" opacity="0.7" />
+<circle cx="498" cy="300" r="4.32" fill="#8b5cf6" opacity="0.7" />
+<circle cx="191" cy="178" r="3.15" fill="#3caea3" opacity="0.7" />
+<circle cx="556" cy="73" r="5.11" fill="#118ab2" opacity="0.7" />
+  <rect x="90" y="620" width="620" height="120" rx="26" fill="#fff8eb" opacity="0.85" />
+  <text x="112" y="694" font-family="'Caveat', 'Comic Sans MS', cursive" font-size="52" fill="#2d241a">Сова-почтальон</text>
+</svg>
